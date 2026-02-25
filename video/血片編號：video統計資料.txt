@@ -1,0 +1,16 @@
+1. band neutrophile : 0.0%
+2. neutrophiles : 0.0%
+3. lymphocyte : 0.0%
+4. monocyte : 0.0%
+5. eosinophile : 0.0%
+6. basophile : 0.0%
+7. meta neutrophile : 0.0%
+8. myelocyte : 0.0%
+9. promyelocyte : 0.0%
+10. atypic lymphocyte : 0.0%
+11. NRBC : 0.0%
+12. myeloblast : 0.0%
+13. lymphoblast : 0.0%
+
+總數=0
+執行時間=

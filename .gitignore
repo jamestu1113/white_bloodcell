@@ -1,0 +1,64 @@
+# =============================================
+#  Python
+# =============================================
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+
+# =============================================
+#  Large model weight files (> 25 MB limit)
+# =============================================
+# Root-level large files
+best_94.089.pt
+WIN_20230213_17_15_11_Pro.mp4
+defalut.avi
+
+# model_data — pkl & pt weights
+model_data/*.pkl
+model_data/*.pt
+model_data/resnet_group/*.pkl
+model_data/resnet_group/bk/
+
+# weights folder (keep README placeholder)
+weights/*.pth
+weights/*.pt
+
+# =============================================
+#  Video files
+# =============================================
+video/*.avi
+video/*.mp4
+
+# =============================================
+#  Temp / output / cache directories
+# =============================================
+answer/
+bilateral/
+calcBackProject/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / misc
+*.log
+*.tmp
+runs/
